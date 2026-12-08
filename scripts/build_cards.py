@@ -11,7 +11,8 @@ from xml.sax.saxutils import escape
 
 OUT = Path(__file__).resolve().parent.parent / "assets" / "cards"
 SANS = "'Inter','Segoe UI','Helvetica Neue',Arial,system-ui,sans-serif"
-COPPER = "#d98b6e"
+AMBER = "#E79548"
+ORANGE = "#DA6921"
 
 PROJECTS = [
     ("ExplainMyXray", "Chest X-ray interpretation: 14 pathologies, region localisation and plain-language explanations on MedGemma-4B. Kaggle MedGemma Impact Challenge submission.", ["Python", "MedGemma"]),
@@ -44,11 +45,11 @@ def slug(name: str) -> str:
 def defs(width: int, height: int) -> str:
     return f"""<defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#101317"/><stop offset="1" stop-color="#16110f"/>
+      <stop offset="0" stop-color="#120b09"/><stop offset="1" stop-color="#1a110d"/>
     </linearGradient>
     <radialGradient id="glow" cx="100%" cy="0%" r="90%">
-      <stop offset="0" stop-color="{COPPER}" stop-opacity="0.20"/>
-      <stop offset="1" stop-color="{COPPER}" stop-opacity="0"/>
+      <stop offset="0" stop-color="{ORANGE}" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="{ORANGE}" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="{width}" height="{height}" rx="12" fill="url(#bg)"/>
@@ -61,10 +62,10 @@ def pills(tags: list[str], x: int, y: int) -> str:
     for tag in tags:
         w = 14 * 2 + int(len(tag) * 7.4)
         out.append(
-            f'<rect x="{cx}" y="{y}" width="{w}" height="26" rx="13" fill="{COPPER}" fill-opacity="0.08" '
-            f'stroke="{COPPER}" stroke-opacity="0.45"/>'
+            f'<rect x="{cx}" y="{y}" width="{w}" height="26" rx="13" fill="{ORANGE}" fill-opacity="0.10" '
+            f'stroke="{ORANGE}" stroke-opacity="0.55"/>'
             f'<text x="{cx + w / 2}" y="{y + 17.5}" text-anchor="middle" font-family="{SANS}" '
-            f'font-size="12" font-weight="600" letter-spacing="0.4" fill="{COPPER}">{escape(tag)}</text>'
+            f'font-size="12" font-weight="600" letter-spacing="0.4" fill="{AMBER}">{escape(tag)}</text>'
         )
         cx += w + 10
     return "\n  ".join(out)
@@ -80,11 +81,11 @@ def lines(text: str, width_chars: int, x: int, y: int, size: int, gap: int, fill
 
 def card(name: str, desc: str, tags: list[str]) -> str:
     w, h = 600, 236
-    arrow = f'<path d="M{w - 50} 46 L{w - 30} 26 M{w - 46} 26 H{w - 30} V42" fill="none" stroke="{COPPER}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
+    arrow = f'<path d="M{w - 50} 46 L{w - 30} 26 M{w - 46} 26 H{w - 30} V42" fill="none" stroke="{AMBER}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>'
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(name)}">
   <title>{escape(name)}</title>
   {defs(w, h)}
-  <rect x="0" y="28" width="3" height="26" fill="{COPPER}"/>
+  <rect x="0" y="28" width="3" height="26" fill="{ORANGE}"/>
   <text x="28" y="48" font-family="{SANS}" font-size="22" font-weight="700" fill="#f4efe9" letter-spacing="-0.3">{escape(name)}</text>
   {arrow}
   {lines(desc, 74, 28, 86, 15, 23, "#a79d94")}
@@ -98,7 +99,7 @@ def flagship(name: str, desc: str, tags: list[str]) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{escape(name)} flagship project">
   <title>{escape(name)}</title>
   {defs(w, h)}
-  <text x="36" y="46" font-family="{SANS}" font-size="12" font-weight="600" letter-spacing="3.5" fill="{COPPER}">FLAGSHIP PROJECT</text>
+  <text x="36" y="46" font-family="{SANS}" font-size="12" font-weight="600" letter-spacing="3.5" fill="{AMBER}">FLAGSHIP PROJECT</text>
   <text x="36" y="84" font-family="{SANS}" font-size="30" font-weight="700" fill="#f4efe9" letter-spacing="-0.5">{escape(name)}</text>
   {lines(desc, 150, 36, 114, 16, 24, "#a79d94")}
   {pills(tags, 36, h - 42)}
@@ -117,7 +118,7 @@ def toolbox() -> str:
             for j, it in enumerate(items)
         )
         cols.append(
-            f'<text x="{x}" y="52" font-family="{SANS}" font-size="12" font-weight="600" letter-spacing="3.5" fill="{COPPER}">{title}</text>\n  {rows}'
+            f'<text x="{x}" y="52" font-family="{SANS}" font-size="12" font-weight="600" letter-spacing="3.5" fill="{AMBER}">{title}</text>\n  {rows}'
         )
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Toolbox">
   <title>Toolbox</title>

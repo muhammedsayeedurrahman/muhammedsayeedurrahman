@@ -3,18 +3,18 @@
   <desc id="d">AI engineer building deployed machine-learning systems</desc>
   <defs>
     <radialGradient id="glow" cx="78%" cy="30%" r="70%">
-      <stop offset="0" stop-color="#d98b6e" stop-opacity="0.28"/>
-      <stop offset="0.55" stop-color="#d98b6e" stop-opacity="0.06"/>
-      <stop offset="1" stop-color="#d98b6e" stop-opacity="0"/>
+      <stop offset="0" stop-color="#DA6921" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#DA6921" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#DA6921" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b0d10"/>
-      <stop offset="1" stop-color="#14100e"/>
+      <stop offset="0" stop-color="#0E0807"/>
+      <stop offset="1" stop-color="#1a110c"/>
     </linearGradient>
     <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#d98b6e" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#d98b6e" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#d98b6e" stop-opacity="0"/>
+      <stop offset="0" stop-color="#DA6921" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#DA6921" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#DA6921" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
       <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
@@ -31,18 +31,18 @@
       <animate attributeName="y" values="-60;340" dur="7s" repeatCount="indefinite"/>
     </rect>
 
-    <text x="72" y="116" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,system-ui,sans-serif" font-size="15" font-weight="600" letter-spacing="3.5" fill="#d98b6e">AI ENGINEER  /  CHENNAI, INDIA</text>
+    <text x="72" y="116" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,system-ui,sans-serif" font-size="15" font-weight="600" letter-spacing="3.5" fill="#E79548">AI ENGINEER  /  CHENNAI, INDIA</text>
     <text x="70" y="188" font-family="'Inter','Segoe UI',system-ui,-apple-system,sans-serif" font-size="58" font-weight="700" fill="#f4efe9" letter-spacing="-1">Muhammed Sayeedur Rahman</text>
     <text x="72" y="236" font-family="'Inter','Segoe UI',system-ui,-apple-system,sans-serif" font-size="22" fill="#a79d94">I build machine-learning systems that ship, from model to production.</text>
     <text x="72" y="286" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,system-ui,sans-serif" font-size="13" font-weight="500" letter-spacing="2.5" fill="#8a8077">DEEPFAKE FORENSICS  ·  MEDICAL AI  ·  VOICE AI  ·  LEGAL TECH</text>
 
-    <g stroke="#d98b6e" stroke-opacity="0.7" stroke-width="2" fill="none" stroke-linecap="round">
+    <g stroke="#DA6921" stroke-opacity="0.7" stroke-width="2" fill="none" stroke-linecap="round">
       <path d="M28 64V34Q28 28 34 28H64"/>
       <path d="M1136 28H1166Q1172 28 1172 34V64"/>
       <path d="M28 276V306Q28 312 34 312H64"/>
       <path d="M1136 312H1166Q1172 312 1172 306V276"/>
     </g>
-    <circle cx="1148" cy="56" r="4" fill="#d98b6e">
+    <circle cx="1148" cy="56" r="4" fill="#DA6921">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/>
     </circle>
   </g>
