@@ -28,7 +28,7 @@
 
 ## Toolbox
 
-| | |
+| Area | Tools |
 |---|---|
 | **Models** | PyTorch, TensorFlow, Hugging Face, scikit-learn, OpenCV, ONNX |
 | **Systems** | FastAPI, React, Vite, Docker, Kubernetes, AWS |
