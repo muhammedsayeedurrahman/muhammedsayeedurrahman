@@ -174,6 +174,22 @@ More of my work: [portfolio](https://portfolio-omega-ruddy-94.vercel.app).
 
 <div align="center">
 
+## Achievements
+
+<a href="https://github.com/muhammedsayeedurrahman?tab=achievements">
+  <img src="https://img.shields.io/badge/%F0%9F%A6%88_Pull_Shark-merged_pull_requests-0D1117?style=for-the-badge&labelColor=58A6FF" alt="Pull Shark"/>
+  <img src="https://img.shields.io/badge/%E2%9A%A1_Quickdraw-closed_within_5_minutes-0D1117?style=for-the-badge&labelColor=58A6FF" alt="Quickdraw"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8E%B2_YOLO-merged_without_review-0D1117?style=for-the-badge&labelColor=58A6FF" alt="YOLO"/>
+</a>
+
+<sub>Earned GitHub achievements. See the full list on my [achievements tab](https://github.com/muhammedsayeedurrahman?tab=achievements).</sub>
+
+</div>
+
+---
+
+<div align="center">
+
 ## Contact
 
 <table>
