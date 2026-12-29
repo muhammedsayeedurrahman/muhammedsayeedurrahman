@@ -4,7 +4,7 @@
 
 <br/>
 
-[Portfolio](https://portfolio-omega-ruddy-94.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/muhammed-sayeedur-rahman-439389324) &nbsp;·&nbsp; [Kaggle](https://www.kaggle.com/sayedash70) &nbsp;·&nbsp; [Email](mailto:muhammedsayeedurrahman@gmail.com)
+[Portfolio](https://muhammed-sr-portfolio.vercel.app) &nbsp;·&nbsp; [Devpost](https://devpost.com/muhammedsayeedurrahman) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/muhammed-sayeedur-rahman-439389324) &nbsp;·&nbsp; [Kaggle](https://www.kaggle.com/sayedash70) &nbsp;·&nbsp; [Email](mailto:muhammedsayeedurrahman@gmail.com)
 
 </div>
 
@@ -31,8 +31,17 @@
 
 <img src="assets/cards/toolbox.svg" alt="Toolbox. Models: PyTorch, TensorFlow, Hugging Face, scikit-learn, OpenCV, ONNX. Systems: FastAPI, React, Vite, Docker, Kubernetes, AWS. Data: PostgreSQL, MongoDB, Redis, Pinecone. Languages: Python, TypeScript, JavaScript, Kotlin, SQL." width="100%"/>
 
-<br/>
+</div>
 
-<sub>Open to collaboration. Issues and pull requests on any of the above are welcome.</sub>
+## Latest shipped & live demos
+
+- [OfferGraph](https://offergraph-ecru.vercel.app/#/stays) ([GitHub](https://github.com/hameed0342j/offergraph)) — multi-supplier hotel & sightseeing offer intelligence (+59.2% available hotel groups across 24 cities)
+- [Countersign](https://devpost.com/software/netrava-intentlock) ([Live](https://wefq-production.up.railway.app/)) — pre-capture purchase-intent verification firewall for AI shopping agents on PayPal Sandbox
+- [HeatGuard](https://heatguard-sage.vercel.app) ([GitHub](https://github.com/muhammedsayeedurrahman/heatguard)) — occupational WBGT heat-risk intervention system with AWS SAM & Amazon Bedrock
+- [ExplainMyXray Live Space](https://huggingface.co/spaces/ExplainMyXray/ExplainMyXray-MedGemma-Spatial) · [Hearback Live](https://hearback-h2.vercel.app) · [ShadowNav GNSS Demo](https://demo-hazel-ten-51.vercel.app) · [Chakravyuha Live](https://chakravyuha-frontend.vercel.app) · [LAWTRIX Live](https://law-six-mocha.vercel.app)
+
+<div align="center">
+
+<sub>Open to hackathons & collaborations — see all builds on [Portfolio](https://muhammed-sr-portfolio.vercel.app) & [Devpost](https://devpost.com/muhammedsayeedurrahman), or say hi on [LinkedIn](https://www.linkedin.com/in/muhammed-sayeedur-rahman-439389324).</sub>
 
 </div>
