@@ -4,7 +4,7 @@
 
 <br/>
 
-[Portfolio](https://portfolio-omega-ruddy-94.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/muhammed-sayeedur-rahman-439389324) &nbsp;·&nbsp; [Kaggle](https://www.kaggle.com/sayedash70) &nbsp;·&nbsp; [Email](mailto:muhammedsayeedurrahman@gmail.com)
+[Portfolio](https://muhammed-sr-portfolio.vercel.app) &nbsp;·&nbsp; [Devpost](https://devpost.com/muhammedsayeedurrahman) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/muhammed-sayeedur-rahman-439389324) &nbsp;·&nbsp; [Kaggle](https://www.kaggle.com/sayedash70) &nbsp;·&nbsp; [Email](mailto:muhammedsayeedurrahman@gmail.com)
 
 </div>
 
@@ -43,9 +43,12 @@ B.Tech in Artificial Intelligence and Data Science at B. S. Abdur Rahman Crescen
 
 ## Other engineering work
 
-- [ExplainMyXray](https://github.com/muhammedsayeedurrahman/ExplainMyXray): chest X-ray interpretation on MedGemma-4B, a Kaggle MedGemma Impact Challenge submission.
-- [Chakravyuha](https://github.com/muhammedsayeedurrahman/chakravyuha): voice-first, multilingual assistant for drafting legal complaints in India.
-- [LAWTRIX](https://github.com/muhammedsayeedurrahman/LAWTRIX): compliance engine for Indian MSME payment laws.
+- [OfferGraph](https://offergraph-ecru.vercel.app/#/stays) ([GitHub](https://github.com/hameed0342j/offergraph)): multi-supplier hotel and sightseeing offer intelligence engine (+59.2% available hotel groups across 24 cities, 0.67 ms p50 local processing).
+- [Countersign](https://devpost.com/software/netrava-intentlock) ([Demo](https://wefq-production.up.railway.app/)): pre-capture purchase-intent verification firewall for AI shopping agents on PayPal Sandbox (85 automated tests).
+- [HeatGuard](https://heatguard-sage.vercel.app) ([GitHub](https://github.com/muhammedsayeedurrahman/heatguard)): occupational heat-risk intervention platform with ISO 7243 WBGT physics, AWS SAM, and Amazon Bedrock.
+- [ExplainMyXray](https://github.com/muhammedsayeedurrahman/ExplainMyXray) ([Live Space](https://huggingface.co/spaces/ExplainMyXray/ExplainMyXray-MedGemma-Spatial)): chest X-ray interpretation on MedGemma-4B, a Kaggle MedGemma Impact Challenge submission.
+- [Chakravyuha](https://github.com/muhammedsayeedurrahman/chakravyuha) ([Live](https://chakravyuha-frontend.vercel.app)): voice-first, multilingual assistant for drafting legal complaints in India.
+- [LAWTRIX](https://github.com/muhammedsayeedurrahman/LAWTRIX) ([Live](https://law-six-mocha.vercel.app)): compliance engine for Indian MSME payment laws.
 - [AuraShield](https://github.com/muhammedsayeedurrahman/AURASHIELD): on-device scam-message detection for Android using ONNX Runtime.
 - [Attendify](https://github.com/muhammedsayeedurrahman/Attendify): geofenced, OTP-based college attendance app (React Native, Expo, Supabase).
 - [DecisionOS](https://github.com/muhammedsayeedurrahman/decisionos): voice-first task and decision platform (Next.js, Supabase).
@@ -64,6 +67,10 @@ B.Tech in Artificial Intelligence and Data Science at B. S. Abdur Rahman Crescen
 - Production-oriented AI applications
 - Open-source software engineering
 
+## Hackathon teaming
+
+Always open to teaming up with strong frontend, UI/UX, mobile, and systems builders for AI, voice, fintech, and edge hackathons. I handle end-to-end ML pipelines (PyTorch/ONNX), FastAPI/Next.js backends, and Android/edge inference in 24–48h sprints — see shipped hackathon builds on [Devpost](https://devpost.com/muhammedsayeedurrahman) or reach out via [LinkedIn](https://www.linkedin.com/in/muhammed-sayeedur-rahman-439389324).
+
 ## Contact
 
-[Portfolio](https://portfolio-omega-ruddy-94.vercel.app) · [LinkedIn](https://www.linkedin.com/in/muhammed-sayeedur-rahman-439389324) · [Kaggle](https://www.kaggle.com/sayedash70) · [Email](mailto:muhammedsayeedurrahman@gmail.com) · [GitHub](https://github.com/muhammedsayeedurrahman)
+[Portfolio](https://muhammed-sr-portfolio.vercel.app) · [Devpost](https://devpost.com/muhammedsayeedurrahman) · [LinkedIn](https://www.linkedin.com/in/muhammed-sayeedur-rahman-439389324) · [Kaggle](https://www.kaggle.com/sayedash70) · [Email](mailto:muhammedsayeedurrahman@gmail.com) · [GitHub](https://github.com/muhammedsayeedurrahman)
